@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md Imran Kabir Joy</title>
-<meta name="claude:search" content="A personal portfolio website for a machine-learning researcher and project manager, with a heartbeat trace as its healthcare motif. Visitors read about research in explainable AI for medical imaging, browse publications with citation counts, experience, education and recognition, and find contact links. It is a black-and-white typographic page with mint colour fields, like a minimal academic homepage or résumé site.">
+<meta name="claude:search" content="A personal portfolio website for a machine-learning researcher and project manager, with a heartbeat trace as its healthcare motif. Visitors read about research in explainable AI for medical imaging, browse publications with citation counts, experience, education and recognition, and find contact links. It is a black-and-white typographic page with mint colour fields, like a minimal academic homepage or résumé site. The publication list and citation figures refresh themselves from scholarly databases.">
 <meta name="description" content="Md Imran Kabir Joy: machine-learning researcher in explainable AI for medical image analysis and Industrial Project Manager at UpSkill Consultancy Inc. 11 publications, 139 Google Scholar citations.">
 <link rel="canonical" href="https://imran-kabir-joy.github.io/">
 <meta property="og:type" content="profile">
@@ -95,6 +95,7 @@ nav a:hover{text-decoration:underline}
 .cite span{text-align:right}
 .cite.new{font:600 13.5px/1 Inter,sans-serif;color:var(--mute);grid-template-columns:1fr}
 .cite.new span{text-align:left}
+.tagnew{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:var(--mint);color:#0b0b0b;font:600 12.5px/1.5 Inter,sans-serif;vertical-align:2px}
 .note{color:var(--mute);font-size:14px;margin-top:20px}
 
 /* experience */
@@ -194,16 +195,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
  </div>
  <div class="field" aria-label="Citation record">
   <svg class="ecg" viewBox="0 0 480 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 52H118l10-14 10 14h22l8 10 12-58 14 84 10-36h34l14-18 16 18h70l10-14 10 14h22l8 10 12-58 14 84 10-36H480" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
-  <p class="big">139</p>
+  <p class="big" id="s-cit">139</p>
   <p class="cap">Google Scholar citations</p>
-  <div class="yrs" role="list" aria-label="Citations per year">
+  <div class="yrs" id="s-years" role="list" aria-label="Citations per year">
    <div class="yr" role="listitem"><span>2024</span><i style="width:25%"></i><span>18</span></div>
    <div class="yr" role="listitem"><span>2025</span><i style="width:100%"></i><span>72</span></div>
    <div class="yr" role="listitem"><span>2026</span><i style="width:62.5%"></i><span>45</span></div>
   </div>
   <div class="trio">
-   <div><span class="num">6</span><small>h-index</small></div>
-   <div><span class="num">5</span><small>i10-index</small></div>
+   <div><span class="num" id="s-h">6</span><small>h-index</small></div>
+   <div><span class="num" id="s-i10">5</span><small>i10-index</small></div>
    <div><span class="num">4</span><small>journals reviewed for</small></div>
   </div>
  </div>
@@ -230,22 +231,22 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
  <div class="wrap">
   <div class="head">
    <h2>Publications</h2>
-   <p>Eleven papers in IEEE proceedings, Springer and international journals.</p>
+   <p><span id="p-count">Eleven</span> papers in IEEE proceedings, Springer and international journals.</p>
   </div>
-  <ol class="pubs">
+  <ol class="pubs" id="pubs">
    <li><div><h3><a href="https://doi.org/10.1109/ICCCNT61001.2024.10725952">Deep learning approaches for multi-class leather texture defect classification</a></h3><p class="meta">Akter, Samman, Lily, Rahman, Prova, <b>Joy</b> · IEEE ICCCNT 2024</p></div><div class="cite" style="--w:100%"><i></i><span>35</span></div></li>
    <li><div><h3><a href="https://arxiv.org/abs/2408.09005">Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease</a></h3><p class="meta">Ahmed, Rahman, Ishrak, <b>Joy</b>, Sabuj, Rahman · arXiv preprint 2024</p></div><div class="cite" style="--w:94%"><i></i><span>33</span></div></li>
    <li><div><h3><a href="https://doi.org/10.28991/ESJ-2025-09-02-027">Vision transformer embedded feature fusion model with pre-trained transformers for keratoconus disease classification</a></h3><p class="meta">Ishrak, Rahman, <b>Joy</b>, Tamuly, Akter, Tanim, Jawar, Ahmed, Rahman · Emerging Science Journal 9(2), 2025</p></div><div class="cite" style="--w:66%"><i></i><span>23</span></div></li>
-   <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135164">Kidney disease classification using deep learning and model interpretability</a></h3><p class="meta">Tamuly, Rahman, Hasan, <b>Joy</b>, Amin, Hoque · IEEE ICCSC 2025</p></div><div class="cite" style="--w:57%"><i></i><span>20</span></div></li>
+   <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135276">Kidney disease classification using deep learning and model interpretability</a></h3><p class="meta">Tamuly, Rahman, Hasan, <b>Joy</b>, Amin, Hoque · IEEE ICCSC 2025</p></div><div class="cite" style="--w:57%"><i></i><span>20</span></div></li>
    <li><div><h3><a href="https://doi.org/10.1007/978-981-95-1365-9_32">Enhancing cervical cancer diagnosis through explainable AI and deep learning techniques</a></h3><p class="meta">Alo, Amin, <b>Joy</b>, Alam, Ramit, Rahman · Springer book chapter, ICTIS 2025</p></div><div class="cite" style="--w:40%"><i></i><span>14</span></div></li>
    <li><div><h3><a href="https://doi.org/10.32996/jcsts.2025.7.5.19">Implementing explainable AI for early detection of chronic kidney disease: Strategic insights for health information systems management</a></h3><p class="meta">Hossain, Kabir, Shakil, <b>Joy</b>, Nabil · J. Computer Science and Technology Studies 7(5), 2025</p></div><div class="cite" style="--w:20%"><i></i><span>7</span></div></li>
    <li><div><h3><a href="https://doi.org/10.1109/ICCAE64891.2025.10980560">DenseNet-driven multi-class classification of skin lesions with data augmentation for improved balance</a></h3><p class="meta">Mustahid, Rahman, <b>Joy</b>, Ishrak, Ahmed, Muzahid · IEEE ICCAE 2025</p></div><div class="cite" style="--w:17%"><i></i><span>6</span></div></li>
-   <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135276">Interpretable deep learning for pneumonia detection in chest X-rays using explainable AI</a></h3><p class="meta">Mazumder, Hoque, Rahman, Tamuly, <b>Joy</b>, Amin · IEEE ICCSC 2025</p></div><div class="cite" style="--w:3%"><i></i><span>1</span></div></li>
-   <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135082">Enhancing medical image diagnosis with interpretability: An ensembled deep learning model for chest cancer classification</a></h3><p class="meta">Rahman, Mazumder, Amin, Hoque, Tamuly, <b>Joy</b> · IEEE ICCSC 2025</p></div><div class="cite new"><span>Newly published</span></div></li>
-   <li><div><h3><a href="https://doi.org/10.1109/ICOSAAS68663.2026.11649299">Deep learning-driven skin cancer diagnosis: Advanced neural network architectures for automated detection and classification in dermatology</a></h3><p class="meta">Hoque, Murtuza, Hamim, <b>Joy</b>, Hasnat, Ibrahim · IEEE ICOSAAS 2026</p></div><div class="cite new"><span>Newly published</span></div></li>
-   <li><div><h3><a href="https://doi.org/10.1109/ICIPCN67432.2026.11438629">Performance benchmarking of transformer-based pretrained deep learning models for keratoconus disease identification</a></h3><p class="meta">Ahmed, Rahman, Ishrak, <b>Joy</b>, Sabuj, Rahman · IEEE ICIPCN 2026</p></div><div class="cite new"><span>Newly published</span></div></li>
+   <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135164">Interpretable deep learning for pneumonia detection in chest X-rays using explainable AI</a></h3><p class="meta">Mazumder, Hoque, Rahman, Tamuly, <b>Joy</b>, Amin · IEEE ICCSC 2025</p></div><div class="cite" style="--w:3%"><i></i><span>1</span></div></li>
+   <li><div><h3><a href="https://doi.org/10.1109/ICOSAAS68663.2026.11649299">Deep learning-driven skin cancer diagnosis: Advanced neural network architectures for automated detection and classification in dermatology</a></h3><p class="meta">Hoque, Murtuza, Hamim, <b>Joy</b>, Hasnat, Ibrahim · IEEE ICOSAAS 2026</p></div><div class="cite new"><span>Not yet cited</span></div></li>
+   <li><div><h3><a href="https://doi.org/10.1109/ICIPCN67432.2026.11438629">Performance benchmarking of transformer-based pretrained deep learning models for keratoconus disease identification</a></h3><p class="meta">Ahmed, Rahman, Ishrak, <b>Joy</b>, Sabuj, Rahman · IEEE ICIPCN 2026</p></div><div class="cite new"><span>Not yet cited</span></div></li>
+   <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135082">Enhancing medical image diagnosis with interpretability: An ensembled deep learning model for chest cancer classification</a></h3><p class="meta">Rahman, Mazumder, Amin, Hoque, Tamuly, <b>Joy</b> · IEEE ICCSC 2025</p></div><div class="cite new"><span>Not yet cited</span></div></li>
   </ol>
-  <p class="note">Citation counts: Google Scholar, December 2026.</p>
+  <p class="note" id="p-note">Citation counts: Google Scholar, updated December 13, 2026. New papers appear automatically.</p>
  </div>
 </section>
 
@@ -318,7 +319,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   </div>
   <ul class="links">
    <li><a href="mailto:imran.kabir.usa@gmail.com">Email <span>imran.kabir.usa@gmail.com</span></a></li>
-   <li><a href="https://scholar.google.com/citations?user=XY_yRYkAAAAJ">Google Scholar <span>139 citations</span></a></li>
+   <li><a href="https://scholar.google.com/citations?user=XY_yRYkAAAAJ">Google Scholar <span id="s-cit2">139 citations</span></a></li>
    <li><a href="https://www.linkedin.com/in/md-imran-kabir-joy/">LinkedIn <span>md-imran-kabir-joy</span></a></li>
    <li><a href="https://github.com/Imran-kabir-joy">GitHub <span>Imran-kabir-joy</span></a></li>
   </ul>
@@ -327,5 +328,99 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </main>
 
 <footer><div class="wrap"><span>© 2026 Md Imran Kabir Joy</span><span>Michigan, United States</span></div></footer>
+<script>
+{
+const AUTHOR = 'A5111325467';
+const SCHOLAR = ['https://raw.githubusercontent.com/Imran-kabir-joy/Imran-kabir-joy.github.io/main/scholar.json', 'scholar.json'];
+const OPENALEX = 'https://api.openalex.org/works?filter=author.id:' + AUTHOR + '&per_page=100&select=id,doi,display_name,publication_year,publication_date,cited_by_count,type,primary_location,authorships';
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
+const words = ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen','Twenty'];
+const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'});
+
+async function getJSON(urls) {
+  for (const u of [].concat(urls)) {
+    try {
+      const ctl = new AbortController();
+      const t = setTimeout(() => ctl.abort(), 8000);
+      const r = await fetch(u, {cache: 'no-cache', signal: ctl.signal});
+      clearTimeout(t);
+      if (r.ok) return await r.json();
+    } catch (e) {}
+  }
+  return null;
+}
+
+function venue(w) {
+  const doi = (w.doi || '').toLowerCase();
+  const src = w.primary_location?.source?.display_name || '';
+  const ieee = doi.match(/10\.1109\/([a-z]+)\d/);
+  if (ieee) return 'IEEE ' + ieee[1].toUpperCase();
+  if (/arxiv/i.test(src) || doi.includes('arxiv')) return 'arXiv preprint';
+  if (doi.startsWith('https://doi.org/10.1007/')) return 'Springer' + (src ? ', ' + src : '');
+  return src;
+}
+
+function authors(w) {
+  return (w.authorships || []).map(a => {
+    const name = a.author?.display_name || '';
+    const last = esc(name.trim().split(/\s+/).pop());
+    return (a.author?.id || '').endsWith(AUTHOR) ? '<b>' + last + '</b>' : last;
+  }).join(', ');
+}
+
+function showScholar(s) {
+  if (!s || !s.citations) return;
+  $('s-cit').textContent = s.citations;
+  $('s-cit2').textContent = s.citations + ' citations';
+  $('s-h').textContent = s.h_index;
+  $('s-i10').textContent = s.i10_index;
+  const ys = Object.entries(s.by_year || {}).sort((a, b) => a[0] - b[0]).slice(-4);
+  const max = Math.max(1, ...ys.map(y => y[1]));
+  if (ys.length) $('s-years').innerHTML = ys.map(([y, c]) =>
+    '<div class="yr" role="listitem"><span>' + esc(y) + '</span><i style="width:' + (100 * c / max).toFixed(1) + '%"></i><span>' + esc(c) + '</span></div>').join('');
+}
+
+function showPapers(works, s) {
+  const sch = new Map((s?.articles || []).map(a => [key(a.title), a]));
+  const seen = new Set();
+  const list = [];
+  for (const w of works) {
+    const k = key(w.display_name);
+    if (!k || seen.has(k)) continue;
+    seen.add(k);
+    const m = sch.get(k);
+    list.push({
+      title: w.display_name, url: w.doi || w.id, meta: authors(w) + ' · ' + esc(venue(w)) + ' ' + esc(w.publication_year || ''),
+      cites: m ? m.cites : (w.cited_by_count || 0), date: w.publication_date || String(w.publication_year || '')
+    });
+  }
+  for (const [k, a] of sch) {
+    if (seen.has(k)) continue;
+    seen.add(k);
+    list.push({title: a.title, url: 'https://scholar.google.com/scholar?q=' + encodeURIComponent(a.title),
+      meta: 'Google Scholar · ' + esc(a.year || ''), cites: a.cites || 0, date: String(a.year || '')});
+  }
+  if (list.length < document.querySelectorAll('#pubs>li').length) return;
+  list.sort((a, b) => b.cites - a.cites || b.date.localeCompare(a.date));
+  const max = Math.max(1, ...list.map(p => p.cites));
+  const recent = new Date(Date.now() - 183 * 864e5).toISOString().slice(0, 10);
+  $('pubs').innerHTML = list.map(p =>
+    '<li><div><h3><a href="' + esc(p.url) + '">' + esc(p.title) + '</a>' + (p.date >= recent ? '<span class="tagnew">New</span>' : '') +
+    '</h3><p class="meta">' + p.meta + '</p></div>' +
+    (p.cites ? '<div class="cite" style="--w:' + Math.max(3, 100 * p.cites / max).toFixed(1) + '%"><i></i><span>' + p.cites + '</span></div>'
+             : '<div class="cite new"><span>Not yet cited</span></div>') + '</li>').join('');
+  $('p-count').textContent = words[list.length] || list.length;
+}
+
+(async () => {
+  const [s, oa] = await Promise.all([getJSON(SCHOLAR), getJSON(OPENALEX)]);
+  try { showScholar(s); } catch (e) {}
+  try { if (oa?.results?.length) showPapers(oa.results, s); } catch (e) {}
+  if (s?.updated) $('p-note').textContent = 'Citation counts: Google Scholar, updated ' + fmtDate(s.updated) + '. New papers appear automatically.';
+})();
+}
+</script>
 </body>
 </html>
