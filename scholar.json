@@ -1,0 +1,69 @@
+{
+ "updated": "2026-12-13",
+ "source": "https://scholar.google.com/citations?user=XY_yRYkAAAAJ",
+ "citations": 139,
+ "h_index": 6,
+ "i10_index": 5,
+ "by_year": {
+  "2024": 18,
+  "2025": 72,
+  "2026": 45
+ },
+ "articles": [
+  {
+   "title": "Deep learning approaches for multi class leather texture defect classifcation",
+   "year": 2024,
+   "cites": 35
+  },
+  {
+   "title": "Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease",
+   "year": 2024,
+   "cites": 33
+  },
+  {
+   "title": "Vision transformer embedded feature fusion model with pre-trained transformers for keratoconus disease classification",
+   "year": 2025,
+   "cites": 23
+  },
+  {
+   "title": "Kidney Disease Classification Using Deep Learning and Model Interpretability",
+   "year": 2025,
+   "cites": 20
+  },
+  {
+   "title": "Enhancing Cervical Cancer Diagnosis Through Explainable AI and Deep Learning Techniques",
+   "year": 2025,
+   "cites": 14
+  },
+  {
+   "title": "Implementing explainable AI for early detection of chronic kidney disease: Strategic insights for health information systems management",
+   "year": 2025,
+   "cites": 7
+  },
+  {
+   "title": "Densenet-driven multi-class classification of skin lesions with data augmentation for improved balance",
+   "year": 2025,
+   "cites": 6
+  },
+  {
+   "title": "Interpretable Deep Learning for Pneumonia Detection in Chest X-rays Using Explainable AI",
+   "year": 2025,
+   "cites": 1
+  },
+  {
+   "title": "Deep Learning-Driven Skin Cancer Diagnosis: Advanced Neural Network Architectures for Automated Detection and Classification in Dermatology",
+   "year": 2026,
+   "cites": 0
+  },
+  {
+   "title": "Performance Benchmarking of Transformer-based Pretrained Deep Learning Models for Keratoconus Disease Identification",
+   "year": 2026,
+   "cites": 0
+  },
+  {
+   "title": "Enhancing Medical Image Diagnosis with Interpretability: An Ensembled Deep Learning Model for Chest Cancer Classification",
+   "year": 2025,
+   "cites": 0
+  }
+ ]
+}
