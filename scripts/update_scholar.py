@@ -1,11 +1,15 @@
 """Refresh scholar.json from the public Google Scholar profile.
 
-Runs daily in GitHub Actions. If Scholar blocks the request or the page
-cannot be parsed, the existing scholar.json is left unchanged.
+Runs daily in GitHub Actions. When the SERPAPI_KEY secret is set, the data
+comes from SerpApi's Google Scholar Author API (Google blocks direct requests
+from GitHub's servers); otherwise the public profile page is read directly.
+If anything fails, the existing scholar.json is left unchanged.
 """
 import datetime
 import json
+import os
 import sys
+import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
@@ -85,29 +89,51 @@ def fetch():
         return r.read().decode("utf-8", "replace")
 
 
-def main():
-    with open(FILE, encoding="utf-8") as f:
-        old = json.load(f)
-    try:
-        page = fetch()
-    except Exception as e:  # blocked, CAPTCHA, network error
-        print(f"Scholar not reachable ({e}); keeping existing data.")
-        return
+def from_page():
     p = ScholarPage()
-    p.feed(page)
+    p.feed(fetch())
     if len(p.totals) < 6:
-        print("Scholar page not parsed (likely a CAPTCHA); keeping existing data.")
-        return
+        raise ValueError("page not parsed (likely a CAPTCHA)")
     by_year = {}
     for right, year in p.years:  # each bar sits a few px right of its year label
         near = [c for r, c in p.bars if right is not None and r is not None and abs(r - right) <= 12]
         by_year[str(year)] = near[0] if near else 0
-    articles = [a for a in p.articles if a["title"]
-                and not any(x in a["title"].lower() for x in EXCLUDE)]
-    new = {
-        "citations": p.totals[0], "h_index": p.totals[2], "i10_index": p.totals[4],
-        "by_year": by_year, "articles": articles,
-    }
+    return {"citations": p.totals[0], "h_index": p.totals[2], "i10_index": p.totals[4],
+            "by_year": by_year, "articles": p.articles}
+
+
+def from_serpapi(key):
+    q = urllib.parse.urlencode({"engine": "google_scholar_author", "author_id": USER,
+                                "hl": "en", "num": 100, "api_key": key})
+    with urllib.request.urlopen("https://serpapi.com/search.json?" + q, timeout=60) as r:
+        d = json.load(r)
+    if d.get("error"):
+        raise ValueError("SerpApi error")
+    table = {k: v for row in d["cited_by"]["table"] for k, v in row.items()}
+    by_year = {str(g["year"]): int(g.get("citations") or 0) for g in d["cited_by"].get("graph", [])}
+    articles = []
+    for a in d.get("articles", []):
+        year = str(a.get("year") or "")
+        articles.append({"title": " ".join((a.get("title") or "").split()),
+                         "year": int(year) if year.isdigit() else None,
+                         "cites": int((a.get("cited_by") or {}).get("value") or 0)})
+    return {"citations": int(table["citations"]["all"]), "h_index": int(table["h_index"]["all"]),
+            "i10_index": int(table["i10_index"]["all"]), "by_year": by_year, "articles": articles}
+
+
+def main():
+    with open(FILE, encoding="utf-8") as f:
+        old = json.load(f)
+    key = os.environ.get("SERPAPI_KEY", "").strip()
+    try:
+        new = from_serpapi(key) if key else from_page()
+    except Exception as e:  # blocked, CAPTCHA, quota, network error
+        print(f"Scholar data not available ({type(e).__name__}: {str(e)[:80].replace(key or '#', '***')}); keeping existing data.")
+        return
+    print("Source:", "SerpApi" if key else "Google Scholar page")
+    new["articles"] = [a for a in new["articles"] if a["title"]
+                       and not any(x in a["title"].lower() for x in EXCLUDE)]
+    articles = new["articles"]
     if new["citations"] < 0.8 * old.get("citations", 0) or not articles:
         print("Parsed data looks incomplete; keeping existing data.")
         return
