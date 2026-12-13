@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md Imran Kabir Joy</title>
-<meta name="claude:search" content="A personal portfolio website for a machine-learning researcher and project manager, with a heartbeat trace as its healthcare motif. Visitors read about research in explainable AI for medical imaging, browse publications with citation counts, experience, education and recognition, and find contact links. It is a black-and-white typographic page with mint colour fields, like a minimal academic homepage or résumé site. The publication list and citation figures refresh themselves from scholarly databases.">
+<meta name="claude:search" content="A personal portfolio website for a machine-learning researcher and project manager, with a heartbeat trace as its healthcare motif. Visitors read about research in explainable AI for medical imaging, browse publications with citation counts, experience, education and recognition, and find contact links. It is a formal black-and-white typographic page with a ruled research-record panel and mint accents, like a minimal academic homepage or résumé site. The publication list and citation figures refresh themselves from scholarly databases.">
 <meta name="description" content="Md Imran Kabir Joy: machine-learning researcher in explainable AI for medical image analysis and Industrial Project Manager at UpSkill Consultancy Inc. 11 publications, 139 Google Scholar citations.">
 <link rel="canonical" href="https://imran-kabir-joy.github.io/">
 <meta property="og:type" content="profile">
@@ -43,28 +43,34 @@ nav a{display:inline-block;padding:8px 0;font-size:15px;text-decoration:none}
 nav a:hover{text-decoration:underline}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-bottom:1px solid var(--line)}
-.who{padding:clamp(40px,7vw,104px) max(5vw,16px) clamp(40px,6vw,80px);display:flex;flex-direction:column;justify-content:center;gap:22px}
-.who h1{font-size:clamp(44px,7.4vw,96px);letter-spacing:-.045em;line-height:.95}
-.role{font:500 clamp(18px,2vw,22px)/1.3 "Space Grotesk",sans-serif}
-.who p.lede{max-width:34em;color:var(--mute)}
-.who p.lede strong{color:var(--ink);font-weight:600}
+.hero{border-bottom:1px solid var(--line);padding-top:clamp(36px,6vw,88px);padding-bottom:clamp(40px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 6vw;align-items:center}
+.who{display:grid;gap:20px}
+.kicker{font-size:15px;color:var(--mute);display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--ink)}
+.who h1{font-size:clamp(40px,5.4vw,72px);letter-spacing:-.035em;line-height:1}
+.who p.lede{max-width:36em;font-size:18px;color:var(--mute)}
+.facts{margin:4px 0 0;border-top:1.5px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--soft)}
+.facts dt{font-weight:600;font-size:14.5px}
+.facts dd{margin:0;font-size:15px;color:var(--mute)}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1.5px solid var(--ink);border-radius:2px;font-weight:600;font-size:15px;text-decoration:none}
 .btn.on{background:var(--ink);color:var(--bg)}
 .btn:hover{background:var(--mint);color:#0b0b0b;border-color:#0b0b0b}
-.field{background:var(--field);color:var(--fink);padding:clamp(36px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:26px;border-left:1px solid var(--line)}
-.ecg{display:block;width:100%;max-width:520px;height:clamp(56px,7vw,90px);margin-bottom:-6px}
-.field .big{font-size:clamp(110px,17vw,232px);letter-spacing:-.06em;line-height:.8}
-.field .cap{font:500 19px/1.3 "Space Grotesk",sans-serif;max-width:18em}
-.yrs{display:grid;gap:10px;max-width:440px}
-.yr{display:grid;grid-template-columns:3.2em minmax(0,1fr) 2.4em;align-items:center;gap:12px;font-size:15px}
-.yr i{display:block;height:14px;background:currentColor}
-.yr span:last-child{text-align:right;font-weight:600}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid currentColor;padding-top:16px;max-width:440px}
-.trio div{display:grid;gap:4px}
-.trio .num{font-size:clamp(30px,3.6vw,44px)}
-.trio small{font-size:13.5px;line-height:1.3}
+.panel{border:1.5px solid var(--ink);background:var(--bg)}
+.ptop{background:var(--field);color:var(--fink);padding:22px 24px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:20px;border-bottom:1.5px solid var(--ink)}
+.seal{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:1.5px solid currentColor;font:700 18px/1 "Space Grotesk",sans-serif;letter-spacing:.02em}
+.ecg{display:block;width:100%;height:56px}
+.stats{padding:6px 24px 0}
+.stat{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--soft);font-size:15px}
+.stat b{font:700 30px/1 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.stat.lead b{font-size:clamp(48px,5vw,64px);letter-spacing:-.04em}
+.yrs{display:grid;gap:8px;padding:16px 24px 4px}
+.yr{display:grid;grid-template-columns:3.2em minmax(0,1fr) 2.4em;align-items:center;gap:12px;font-size:14px;color:var(--mute)}
+.yr i{display:block;height:10px;background:var(--acc)}
+.yr span:last-child{text-align:right;font-weight:600;color:var(--ink)}
+.src{padding:10px 24px 18px;font-size:13.5px;color:var(--mute)}
 
 /* sections */
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 6vw;align-items:end;margin-bottom:clamp(28px,4vw,52px)}
@@ -143,8 +149,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media(max-width:980px){
- .hero,.cols,.contact .wrap{grid-template-columns:minmax(0,1fr)}
- .field{border-left:0;border-top:1px solid var(--line)}
+ .hero .wrap,.cols,.contact .wrap{grid-template-columns:minmax(0,1fr)}
  .areas{grid-template-columns:minmax(0,1fr)}
  .areas li,.areas li+li{padding:22px 0;border-left:0;border-top:1px solid var(--soft)}
  .areas li:first-child{border-top:0}
@@ -160,6 +165,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
  nav a{font-size:14.5px}
  .links a{flex-direction:column;gap:2px}
  .links a span{text-align:left}
+ .facts div{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header{position:static}.btns{display:none}}
@@ -181,11 +187,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </header>
 
 <main id="main">
-<section class="hero" id="top" aria-label="Introduction">
+<section class="hero band" id="top" aria-label="Introduction">
+ <div class="wrap">
  <div class="who">
-  <h1>Md Imran<br>Kabir Joy</h1>
-  <p class="role">Machine Learning Researcher · Industrial Project Manager</p>
-  <p class="lede">I develop <strong>explainable deep learning models</strong> for medical image analysis and lead research and development at <strong>UpSkill Consultancy Inc.</strong></p>
+  <p class="kicker">Machine Learning Researcher · Industrial Project Manager</p>
+  <h1>Md Imran Kabir Joy</h1>
+  <p class="lede">I develop explainable deep learning models for medical image analysis and lead research and development at UpSkill Consultancy Inc.</p>
+  <dl class="facts">
+   <div><dt>Position</dt><dd>Industrial Project Manager, UpSkill Consultancy Inc., New York</dd></div>
+   <div><dt>Research</dt><dd>Explainable AI, Vision Transformers, medical image analysis</dd></div>
+   <div><dt>Education</dt><dd>M.S., Central Michigan University · B.Sc., Daffodil International University</dd></div>
+  </dl>
   <div class="btns">
    <a class="btn on" href="https://scholar.google.com/citations?user=XY_yRYkAAAAJ">Google Scholar</a>
    <a class="btn" href="https://www.linkedin.com/in/md-imran-kabir-joy/">LinkedIn</a>
@@ -193,20 +205,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
    <a class="btn" href="mailto:imran.kabir.usa@gmail.com">Email</a>
   </div>
  </div>
- <div class="field" aria-label="Citation record">
-  <svg class="ecg" viewBox="0 0 480 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 52H118l10-14 10 14h22l8 10 12-58 14 84 10-36h34l14-18 16 18h70l10-14 10 14h22l8 10 12-58 14 84 10-36H480" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
-  <p class="big" id="s-cit">139</p>
-  <p class="cap">Google Scholar citations</p>
+ <aside class="panel" aria-label="Research record">
+  <div class="ptop">
+   <span class="seal" aria-hidden="true">IKJ</span>
+   <svg class="ecg" viewBox="0 0 480 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 52H118l10-14 10 14h22l8 10 12-58 14 84 10-36h34l14-18 16 18h70l10-14 10 14h22l8 10 12-58 14 84 10-36H480" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+  </div>
+  <div class="stats">
+   <p class="stat lead"><span>Citations</span><b id="s-cit">139</b></p>
+   <p class="stat"><span>h-index</span><b id="s-h">6</b></p>
+   <p class="stat"><span>i10-index</span><b id="s-i10">5</b></p>
+   <p class="stat"><span>Publications</span><b id="s-pubs">11</b></p>
+  </div>
   <div class="yrs" id="s-years" role="list" aria-label="Citations per year">
    <div class="yr" role="listitem"><span>2024</span><i style="width:25%"></i><span>18</span></div>
    <div class="yr" role="listitem"><span>2025</span><i style="width:100%"></i><span>72</span></div>
    <div class="yr" role="listitem"><span>2026</span><i style="width:62.5%"></i><span>45</span></div>
   </div>
-  <div class="trio">
-   <div><span class="num" id="s-h">6</span><small>h-index</small></div>
-   <div><span class="num" id="s-i10">5</span><small>i10-index</small></div>
-   <div><span class="num">4</span><small>journals reviewed for</small></div>
-  </div>
+  <p class="src">Source: Google Scholar, updated daily</p>
+ </aside>
  </div>
 </section>
 
@@ -412,6 +428,7 @@ function showPapers(works, s) {
     (p.cites ? '<div class="cite" style="--w:' + Math.max(3, 100 * p.cites / max).toFixed(1) + '%"><i></i><span>' + p.cites + '</span></div>'
              : '<div class="cite new"><span>Not yet cited</span></div>') + '</li>').join('');
   $('p-count').textContent = words[list.length] || list.length;
+  $('s-pubs').textContent = list.length;
 }
 
 (async () => {
