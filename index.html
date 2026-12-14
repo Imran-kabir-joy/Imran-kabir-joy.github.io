@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md Imran Kabir Joy</title>
-<meta name="claude:search" content="A personal portfolio website for a machine-learning researcher and project manager, with a heartbeat trace as its healthcare motif. Visitors read about research in explainable AI for medical imaging, browse publications with citation counts, experience, education and recognition, and find contact links. It is a formal black-and-white typographic page with a ruled research-record panel and mint accents, like a minimal academic homepage or résumé site. The publication list and citation figures refresh themselves from scholarly databases.">
+<meta name="claude:search" content="A personal portfolio website for a machine-learning researcher and project manager, with a heartbeat trace as its healthcare motif. Visitors read about research in explainable AI for medical imaging, browse publications with citation counts, experience, education and recognition, and find contact links. It is a formal black-and-white typographic page with a ruled research-record panel and mint accents, like a minimal academic homepage or résumé site. It also features a healthcare operations platform with a link to its live demo. The publication list and citation figures refresh themselves from scholarly databases.">
 <meta name="description" content="Md Imran Kabir Joy: machine-learning researcher in explainable AI for medical image analysis and Industrial Project Manager at UpSkill Consultancy Inc. 11 publications, 139 Google Scholar citations.">
 <link rel="canonical" href="https://imran-kabir-joy.github.io/">
 <meta property="og:type" content="profile">
@@ -104,6 +104,13 @@ nav a:hover{text-decoration:underline}
 .tagnew{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:var(--mint);color:#0b0b0b;font:600 12.5px/1.5 Inter,sans-serif;vertical-align:2px}
 .note{color:var(--mute);font-size:14px;margin-top:20px}
 
+/* platform */
+.plat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 6vw;align-items:start}
+.ptext{display:grid;gap:22px}
+.ptext>p{font-size:17px;max-width:40em}
+.ptext .tags{margin-top:0}
+.pcards{display:grid;gap:14px}
+
 /* experience */
 .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px 6vw}
 .jobs>li{display:grid;grid-template-columns:11em minmax(0,1fr);gap:6px 28px;padding:24px 0;border-top:1px solid var(--soft)}
@@ -149,7 +156,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media(max-width:980px){
- .hero .wrap,.cols,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap,.cols,.contact .wrap,.plat{grid-template-columns:minmax(0,1fr)}
  .areas{grid-template-columns:minmax(0,1fr)}
  .areas li,.areas li+li{padding:22px 0;border-left:0;border-top:1px solid var(--soft)}
  .areas li:first-child{border-top:0}
@@ -265,6 +272,28 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
    <li><div><h3><a href="https://doi.org/10.1109/ICCSC66714.2025.11135082">Enhancing medical image diagnosis with interpretability: An ensembled deep learning model for chest cancer classification</a></h3><p class="meta">Rahman, Mazumder, Amin, Hoque, Tamuly, <b>Joy</b> · IEEE ICCSC 2025</p></div><div class="cite new"><span>Not yet cited</span></div></li>
   </ol>
   <p class="note" id="p-note">Citation counts: Google Scholar, updated December 13, 2026. New papers appear automatically.</p>
+ </div>
+</section>
+
+<section class="band rule" id="platform">
+ <div class="wrap">
+  <div class="head">
+   <h2>Healthcare operations platform</h2>
+   <p>An AI-driven platform that brings clinical, pharmacy, supply-chain, billing and workforce operations into one system, with explainable decision support.</p>
+  </div>
+  <div class="plat">
+   <div class="ptext">
+    <p>I contributed to the <strong>AI-Driven Healthcare Operations Intelligence &amp; Resource Optimization Platform</strong>, developed with Somikoron IT. It is designed for pharmacies, clinics, hospitals, diagnostic centers and healthcare distributors, and keeps every AI recommendation transparent and subject to human approval.</p>
+    <ul class="tags" aria-label="Platform modules">
+     <li>Patient &amp; clinical workflows</li><li>EMR and telehealth</li><li>Laboratory &amp; diagnostics</li><li>Pharmacy POS &amp; inventory</li><li>Warehouse &amp; procurement</li><li>Billing &amp; insurance claims</li><li>Workforce scheduling</li><li>Compliance &amp; audit</li><li>AI forecasting &amp; replenishment</li>
+    </ul>
+    <div class="btns"><a class="btn on" href="https://somikoronit.com/healthcare-platform/#/dashboard">Open the live demo</a></div>
+   </div>
+   <div class="pcards">
+    <div class="card"><h3>Book, 2026</h3><p>Co-author of <em>AI-Driven Healthcare Operations Intelligence &amp; Resource Optimization Platform: A Scalable Framework for Predictive Analytics, Intelligent Resource Allocation, Interoperability, and Operational Resilience in Modern Healthcare</em>. 62 pages, seven authors.</p></div>
+    <div class="card mint"><h3>Copyright No. 1249097</h3><p>Registered with the Canadian Intellectual Property Office, August 2026 (co-author).</p></div>
+   </div>
+  </div>
  </div>
 </section>
 
