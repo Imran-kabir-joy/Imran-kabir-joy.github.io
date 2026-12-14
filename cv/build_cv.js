@@ -95,6 +95,8 @@ const children = [
   N('Alo, A. P., Amin, M. R., **Joy, M. I. K.**, Alam, K. R., Ramit, S. S., & Rahman, M. S. (2025). Enhancing cervical cancer diagnosis through explainable AI and deep learning techniques. In J. Choudrie, E. Tuba, T. Perumal, & A. Joshi (Eds.), __ICT for Intelligent Systems: Proceedings of ICTIS 2025, Volume 1__ (Smart Innovation, Systems and Technologies, Vol. 325, pp. 391–401). Springer. https://doi.org/10.1007/978-981-95-1365-9_32 **[Cited by 14]**'),
   N('Mustahid, A. A. M., Rahman, M. S., **Joy, M. I. K.**, Ishrak, M. F., Ahmed, N., & Muzahid, A. A. M. (2025). DenseNet-driven multi-class classification of skin lesions with data augmentation for improved balance. __2025 17th International Conference on Computer and Automation Engineering (ICCAE)__, 38–43. IEEE. https://doi.org/10.1109/ICCAE64891.2025.10980560 **[Cited by 6]**'),
   N('Akter, T., Samman, A. S. A., Lily, A. H., Rahman, M. S., Prova, N. N. I., & **Joy, M. I. K.** (2024). Deep learning approaches for multi-class leather texture defect classification. __2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)__, 1–6. IEEE. https://doi.org/10.1109/ICCCNT61001.2024.10725952 **[Cited by 35]**'),
+  P('**Books**', { after: 40, p: { spacing: { before: 80, after: 40 } } }),
+  N('Hoque, M. M., Tanim, D. M., Islam, M. A., **Joy, M. I. K.**, Jahan, A., Alif, T. F., & Ahmed, N. (2026). __AI-driven healthcare operations intelligence & resource optimization platform: A scalable framework for predictive analytics, intelligent resource allocation, interoperability, and operational resilience in modern healthcare__ (62 pp.). Canadian copyright registration No. 1249097.'),
   P('**Preprints**', { after: 40, p: { spacing: { before: 80, after: 40 } } }),
   N('Ahmed, N., Rahman, M. M., Ishrak, M. F., **Joy, M. I. K.**, Sabuj, M. S. H., & Rahman, M. S. (2024). Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease. __arXiv preprint__ arXiv:2408.09005. **[Cited by 33]**'),
 
@@ -117,6 +119,7 @@ const children = [
   B('__Desh Journal__, September 8, 2026: coverage of the research team\'s work in artificial intelligence, healthcare technology, and digital governance.'),
 
   Sec('TECHNICAL PROJECTS'),
+  B('**AI-Driven Healthcare Operations Intelligence & Resource Optimization Platform** (Somikoron IT, 2026): Contributed to a modular healthcare operations platform and its interactive UI demonstration, covering patient and clinical workflows, EMR and telehealth, laboratory and diagnostics, pharmacy POS and inventory, warehouse and procurement, billing and insurance claims, workforce scheduling, and compliance, with AI decision support for forecasting, replenishment, and resource optimization under human review. Live demo: somikoronit.com/healthcare-platform'),
   B('**Travelly** (Final-Year Project): Android app for public transport routes, fares, and arrival times, with driver verification and emergency calling. Java, Firebase, JavaScript.'),
   B('**Mosaic**: Video-sharing platform with uploading, organizing, favorites, and personalized suggestions. HTML, CSS, JavaScript, Django, SQLite.'),
   B('**Creative Agency**: Web application for selling digital services, with user ordering and admin dashboards. React, Node.js, Express.js, MongoDB Atlas, Firebase.'),
