@@ -104,9 +104,10 @@ const children = [
   B('Google Scholar (as of December 13, 2026): **139 citations**, **h-index 6**, **i10-index 5**; citations by year: 18 (2024), 72 (2025), 45 (2026).'),
   B('Research cited by independent researchers in __Scientific Reports__ (2026), __Frontiers in Medicine__ (2026), and __Ingénierie des Systèmes d\'Information__ (2025, 2026).'),
 
-  Sec('EDITORIAL & PEER REVIEW SERVICE'),
+  Sec('EDITORIAL, PEER REVIEW & PROFESSIONAL MEMBERSHIP'),
   B('Editorial Board Member, __The Science Post__ (Department of Engineering Management, Central Michigan University affiliation). thesciencepostjournal.com/index.php/tsp/about/editorialTeam'),
   B('Peer reviewer for four international journals, each awarding a Certificate of Excellence in Reviewing: __Current Journal of Applied Science and Technology__ (March 2026), __Journal of Engineering Research and Reports__ (June 2026), __Asian Journal of Research in Computer Science__ (July 2026), and __South Asian Journal of Social Studies and Economics__ (August 2026).'),
+  B('IEEE Member, Southeastern Michigan Section (Member No. 102079063; valid through December 2027).'),
 
   Sec('MEDIA COVERAGE'),
   B('__TechBullion__ (USA), March 25, 2026: featured for contributions to explainable AI in healthcare and transparent AI-driven medical diagnosis.'),
