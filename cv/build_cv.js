@@ -32,7 +32,7 @@ const Sub = t => new Paragraph({ keepNext: true, children: runs(t, { italics: tr
 const children = [
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40 }, children: [new TextRun({ text: 'MD IMRAN KABIR JOY', bold: true, size: 34, color: '1F3864' })] }),
   P('2283 Edwin Street, Hamtramck, MI 48212, USA  |  (989) 572-3367', { align: AlignmentType.CENTER, after: 0, run: { size: 19 } }),
-  P('imran.kabir.usa@gmail.com  |  joy1m@cmich.edu  |  linkedin.com/in/md-imran-kabir-joy', { align: AlignmentType.CENTER, after: 0, run: { size: 19 } }),
+  P('imran.kabir.usa@gmail.com  |  MD_Imran_kabir_joy@ieee.org  |  joy1m@cmich.edu  |  linkedin.com/in/md-imran-kabir-joy', { align: AlignmentType.CENTER, after: 0, run: { size: 19 } }),
   P('github.com/Imran-kabir-joy  |  imran-kabir-joy.github.io  |  scholar.google.com/citations?user=XY_yRYkAAAAJ', { align: AlignmentType.CENTER, after: 60, run: { size: 19 } }),
 
   Sec('PROFESSIONAL SUMMARY'),
