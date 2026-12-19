@@ -18,7 +18,7 @@ function runs(text, base = {}) {
 }
 const P = (t, o = {}) => new Paragraph({ children: runs(t, o.run), spacing: { after: o.after ?? 60 }, alignment: o.align, ...(o.p || {}) });
 const Sec = t => new Paragraph({ children: [new TextRun({ text: t, bold: true, size: 23, color: '1F3864' })],
-  spacing: { before: 150, after: 60 }, keepNext: true,
+  spacing: { before: 120, after: 60 }, keepNext: true,
   border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: '1F3864', space: 2 } } });
 const B = t => new Paragraph({ numbering: { reference: 'b', level: 0 }, children: runs(t), spacing: { after: 30 } });
 const BK = t => new Paragraph({ numbering: { reference: 'b', level: 0 }, children: runs(t), spacing: { after: 30 }, keepNext: true, keepLines: true });
@@ -79,10 +79,11 @@ const children = [
   B('Served as teaching assistant for the Department of Computer Science and Engineering, Faculty of Science and Information Technology (FSIT).'),
 
   Sec('INTELLECTUAL PROPERTY'),
-  B('UK Registered Design No. 6495229, "Computer for AI-Based Predictive Risk & Decision Support," UK Intellectual Property Office; registered December 26, 2025, granted January 27, 2026; Locarno Class 14-02 (data processing equipment). Co-proprietor with Md Nagib Mahfuz Sunny and Md Ruhul Amin.'),
+  B('UK Registered Design No. 6495229 (registered design, not a patent), "Computer for AI-Based Predictive Risk & Decision Support," UK Intellectual Property Office; registered December 26, 2025; certificate issued January 27, 2026; Locarno Class 14-02. Co-proprietor with Md Nagib Mahfuz Sunny and Md Ruhul Amin.'),
   B('Copyright Registration No. 1249097, "AI-Driven Healthcare Operations Intelligence & Resource Optimization Platform," Canadian Intellectual Property Office, August 30, 2026 (co-author).'),
   B('Copyright Registration No. 1249093, "AI-Enabled Enterprise Operations Intelligence and Management Platform," Canadian Intellectual Property Office, August 29, 2026 (co-author).'),
   Sec('RESEARCH & PUBLICATIONS'),
+  P('Status: all works listed below are published; no granted patents.', { after: 40 }),
   P('**Journal Articles**', { after: 40 }),
   N('Ishrak, M. F., Rahman, M. M., **Joy, M. I. K.**, Tamuly, A., Akter, S., Tanim, D. M., Jawar, S., Ahmed, N., & Rahman, M. S. (2025). Vision transformer embedded feature fusion model with pre-trained transformers for keratoconus disease classification. __Emerging Science Journal__, 9(2), 1037–1075. https://doi.org/10.28991/ESJ-2025-09-02-027 **[Cited by 23]**'),
   N('Hossain, K. M. S., Kabir, J. U. Z., Shakil, F. I., **Joy, M. I. K.**, & Nabil, A. R. (2025). Implementing explainable AI for early detection of chronic kidney disease: Strategic insights for health information systems management. __Journal of Computer Science and Technology Studies__, 7(5), 140–153. https://doi.org/10.32996/jcsts.2025.7.5.19 **[Cited by 7]**'),
@@ -101,11 +102,11 @@ const children = [
   N('Ahmed, N., Rahman, M. M., Ishrak, M. F., **Joy, M. I. K.**, Sabuj, M. S. H., & Rahman, M. S. (2024). Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease. __arXiv preprint__ arXiv:2408.09005. **[Cited by 33]**'),
 
   Sec('CITATIONS'),
-  B('Google Scholar (as of December 13, 2026): **139 citations**, **h-index 6**, **i10-index 5**; citations by year: 18 (2024), 72 (2025), 45 (2026).'),
+  B('Google Scholar (as of December 16, 2026): **139 citations**, **h-index 6**, **i10-index 5**; citations by year: 18 (2024), 70 (2025), 47 (2026).'),
   B('Research cited by independent researchers in __Scientific Reports__ (2026), __Frontiers in Medicine__ (2026), and __Ingénierie des Systèmes d\'Information__ (2025, 2026).'),
 
   Sec('EDITORIAL, PEER REVIEW & PROFESSIONAL MEMBERSHIP'),
-  B('Editorial Board Member, __The Science Post__ (Department of Engineering Management, Central Michigan University affiliation). thesciencepostjournal.com/index.php/tsp/about/editorialTeam'),
+  B('Editorial Board Member, __The Science Post__ (Department of Engineering Management, Central Michigan University affiliation).'),
   B('Peer reviewer for four international journals, each awarding a Certificate of Excellence in Reviewing: __Current Journal of Applied Science and Technology__ (March 2026), __Journal of Engineering Research and Reports__ (June 2026), __Asian Journal of Research in Computer Science__ (July 2026), and __South Asian Journal of Social Studies and Economics__ (August 2026).'),
   B('IEEE Member, Southeastern Michigan Section (Member No. 102079063; valid through December 2027).'),
 
