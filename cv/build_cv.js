@@ -31,7 +31,7 @@ const Sub = t => new Paragraph({ keepNext: true, children: runs(t, { italics: tr
 
 const children = [
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40 }, children: [new TextRun({ text: 'MD IMRAN KABIR JOY', bold: true, size: 34, color: '1F3864' })] }),
-  P('2283 Edwin Street, Hamtramck, MI 48212, USA  |  (989) 572-3367', { align: AlignmentType.CENTER, after: 0, run: { size: 19 } }),
+  P('2283 Edwin Street, Hamtramck, MI 48212, USA  |  (989) 572-3367  |  ORCID: 0009-0000-0121-800X', { align: AlignmentType.CENTER, after: 0, run: { size: 19 } }),
   P('imran.kabir.usa@gmail.com  |  MD_Imran_kabir_joy@ieee.org  |  joy1m@cmich.edu  |  linkedin.com/in/md-imran-kabir-joy', { align: AlignmentType.CENTER, after: 0, run: { size: 19 } }),
   P('github.com/Imran-kabir-joy  |  imran-kabir-joy.github.io  |  scholar.google.com/citations?user=XY_yRYkAAAAJ', { align: AlignmentType.CENTER, after: 60, run: { size: 19 } }),
 
@@ -89,7 +89,7 @@ const children = [
   N('Hossain, K. M. S., Kabir, J. U. Z., Shakil, F. I., **Joy, M. I. K.**, & Nabil, A. R. (2025). Implementing explainable AI for early detection of chronic kidney disease: Strategic insights for health information systems management. __Journal of Computer Science and Technology Studies__, 7(5), 140–153. https://doi.org/10.32996/jcsts.2025.7.5.19 **[Cited by 7]**'),
   P('**Conference Papers and Book Chapters**', { after: 40, p: { spacing: { before: 80, after: 40 } } }),
   N('Hoque, M. M., Murtuza, M. G., Hamim, M. A., **Joy, M. I. K.**, Hasnat, M. A., & Ibrahim, W. M. (2026). Deep learning-driven skin cancer diagnosis: Advanced neural network architectures for automated detection and classification in dermatology. __2026 International Conference on Intelligent and Sustainable AI Systems (ICOSAAS)__. IEEE. https://doi.org/10.1109/ICOSAAS68663.2026.11649299'),
-  N('Ahmed, N., Rahman, M. M., Ishrak, M. F., **Joy, M. I. K.**, Sabuj, M. S. H., & Rahman, M. S. (2026). Performance benchmarking of transformer-based pretrained deep learning models for keratoconus disease identification. __2026 6th International Conference on Image Processing and Capsule Networks (ICIPCN)__. IEEE. https://doi.org/10.1109/ICIPCN67432.2026.11438629'),
+  N('Ahmed, N., Rahman, M. M., Ishrak, M. F., **Joy, M. I. K.**, Sabuj, M. S. H., & Rahman, M. S. (2026). Performance benchmarking of transformer-based pretrained deep learning models for keratoconus disease identification. __2026 6th International Conference on Image Processing and Capsule Networks (ICIPCN)__, 602–608. IEEE. https://doi.org/10.1109/ICIPCN67432.2026.11438629. Preprint version: arXiv:2408.09005 (2024). **[Cited by 33, including the preprint]**'),
   N('Tamuly, A., Rahman, M. M., Hasan, J., **Joy, M. I. K.**, Amin, M. R., & Hoque, M. M. (2025). Kidney disease classification using deep learning and model interpretability. __2025 International Conference on Circuit, Systems and Communication (ICCSC)__, 1–6. IEEE. https://doi.org/10.1109/ICCSC66714.2025.11135276 **[Cited by 20]**'),
   N('Mazumder, M. S. A., Hoque, M. M., Rahman, M. M., Tamuly, A., **Joy, M. I. K.**, & Amin, M. R. (2025). Interpretable deep learning for pneumonia detection in chest X-rays using explainable AI. __2025 International Conference on Circuit, Systems and Communication (ICCSC)__, 1–6. IEEE. https://doi.org/10.1109/ICCSC66714.2025.11135164 **[Cited by 1]**'),
   N('Rahman, M. M., Mazumder, M. S. A., Amin, M. R., Hoque, M. M., Tamuly, A., & **Joy, M. I. K.** (2025). Enhancing medical image diagnosis with interpretability: An ensembled deep learning model for chest cancer classification. __2025 International Conference on Circuit, Systems and Communication (ICCSC)__, 1–7. IEEE. https://doi.org/10.1109/ICCSC66714.2025.11135082'),
@@ -98,8 +98,6 @@ const children = [
   N('Akter, T., Samman, A. S. A., Lily, A. H., Rahman, M. S., Prova, N. N. I., & **Joy, M. I. K.** (2024). Deep learning approaches for multi-class leather texture defect classification. __2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)__, 1–6. IEEE. https://doi.org/10.1109/ICCCNT61001.2024.10725952 **[Cited by 35]**'),
   P('**Books**', { after: 40, p: { spacing: { before: 80, after: 40 } } }),
   N('Hoque, M. M., Tanim, D. M., Islam, M. A., **Joy, M. I. K.**, Jahan, A., Alif, T. F., & Ahmed, N. (2026). __AI-driven healthcare operations intelligence & resource optimization platform: A scalable framework for predictive analytics, intelligent resource allocation, interoperability, and operational resilience in modern healthcare__ (62 pp.). Canadian copyright registration No. 1249097.'),
-  P('**Preprints**', { after: 40, p: { spacing: { before: 80, after: 40 } } }),
-  N('Ahmed, N., Rahman, M. M., Ishrak, M. F., **Joy, M. I. K.**, Sabuj, M. S. H., & Rahman, M. S. (2024). Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease. __arXiv preprint__ arXiv:2408.09005. **[Cited by 33]**'),
 
   Sec('CITATIONS'),
   B('Google Scholar (as of December 16, 2026): **139 citations**, **h-index 6**, **i10-index 5**; citations by year: 18 (2024), 70 (2025), 47 (2026).'),
