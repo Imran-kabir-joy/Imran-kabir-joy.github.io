@@ -179,7 +179,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
  .facts div{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header{position:static}.btns{display:none}}
+.mailbtn{cursor:pointer}
+/* message form */
+.mdlg{width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:1.5px solid var(--ink);border-radius:2px;background:var(--bg);color:var(--ink)}
+.mdlg::backdrop{background:rgba(0,0,0,.55)}
+.mdlg form{display:grid;gap:14px;padding:clamp(20px,4vw,32px)}
+.mdlg .mtop{display:flex;justify-content:space-between;align-items:start;gap:16px}
+.mdlg h2{font-size:28px}
+.mdlg .x{background:none;border:0;color:inherit;font-size:26px;line-height:1;cursor:pointer;padding:4px 8px}
+.mdlg label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.mdlg input,.mdlg textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--bg);border:1.5px solid var(--ink);border-radius:2px;padding:10px 12px;width:100%}
+.mdlg textarea{min-height:140px;resize:vertical}
+.mdlg .hp{position:absolute;left:-9999px}
+.mdlg .mnote{font-size:14px;color:var(--mute)}
+.mdlg .mstat{font-size:15px;min-height:1.4em}
+.mdlg .mstat.ok{color:light-dark(#0a7a3a,#7fe0a6)}.mdlg .mstat.err{color:light-dark(#b3261e,#ff8a80)}
+.mdlg button.btn{cursor:pointer;justify-self:start;background:var(--ink);color:var(--bg);font-family:inherit}
+.mdlg button.btn:disabled{opacity:.6;cursor:wait}
+.contact .btn{margin-top:24px;border-color:currentColor}
+@media print{.mdlg{display:none}header{position:static}.btns{display:none}}
 </style>
 </head>
 <body>
@@ -216,7 +234,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
    <a class="btn" href="https://scholar.google.com/citations?user=XY_yRYkAAAAJ">Google Scholar</a>
    <a class="btn" href="https://www.linkedin.com/in/md-imran-kabir-joy/">LinkedIn</a>
    <a class="btn" href="https://github.com/Imran-kabir-joy">GitHub</a>
-   <a class="btn" href="mailto:imran.kabir.usa@gmail.com">Email</a>
+   <a class="btn mailbtn" href="mailto:imran.kabir.usa@gmail.com">Email</a>
   </div>
  </div>
  <aside class="panel" aria-label="Research record">
@@ -395,6 +413,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <div>
    <h2>Get in<br>touch</h2>
    <p>Open to research collaboration and doctoral opportunities.</p>
+   <a class="btn mailbtn" href="mailto:imran.kabir.usa@gmail.com">Send me a message</a>
   </div>
   <ul class="links">
    <li><a href="mailto:imran.kabir.usa@gmail.com">Email <span>imran.kabir.usa@gmail.com</span></a></li>
@@ -411,6 +430,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </section>
 </main>
 
+<dialog class="mdlg" id="mdlg" aria-labelledby="mdlg-h">
+ <form id="mform" novalidate>
+  <div class="mtop"><h2 id="mdlg-h">Send a message</h2><button type="button" class="x" id="mclose" aria-label="Close">×</button></div>
+  <p class="mnote">Your message goes straight to Md Imran Kabir Joy's inbox. He will reply to the email address you enter.</p>
+  <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
+  <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+  <label>Subject<input name="subject" maxlength="200"></label>
+  <label>Message<textarea name="message" required maxlength="5000"></textarea></label>
+  <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="btn" type="submit" id="msend">Send message</button>
+  <p class="mstat" id="mstat" role="status" aria-live="polite"></p>
+  <p class="mnote">Prefer your own email app? Write to <a href="mailto:imran.kabir.usa@gmail.com">imran.kabir.usa@gmail.com</a>.</p>
+ </form>
+</dialog>
 <footer><div class="wrap"><span>© 2026 Md Imran Kabir Joy</span><span>Michigan, United States</span></div></footer>
 <script>
 {
@@ -513,6 +546,44 @@ function showPapers(works, s) {
   if (s?.updated) $('p-note').textContent = 'Citation counts: Google Scholar, updated ' + fmtDate(s.updated) + '. New papers appear automatically.';
 })();
 }
+</script>
+<script>
+(() => {
+  const dlg = document.getElementById('mdlg'), form = document.getElementById('mform');
+  const stat = document.getElementById('mstat'), send = document.getElementById('msend');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  document.querySelectorAll('.mailbtn').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); stat.textContent = ''; stat.className = 'mstat'; dlg.showModal();
+    form.elements.name.focus();
+  }));
+  document.getElementById('mclose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = form.elements;
+    if (f._honey.value) return;
+    if (!f.name.value.trim() || !f.message.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) {
+      stat.className = 'mstat err'; stat.textContent = 'Please enter your name, a valid email address and a message.'; return;
+    }
+    send.disabled = true; stat.className = 'mstat'; stat.textContent = 'Sending…';
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/imran.kabir.usa@gmail.com', {
+        method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'},
+        body: JSON.stringify({
+          name: f.name.value.trim(), email: f.email.value.trim(),
+          _subject: 'Website message: ' + (f.subject.value.trim() || 'New message from imran-kabir-joy.github.io'),
+          message: f.message.value.trim(), _replyto: f.email.value.trim(), _template: 'table', _captcha: 'false'
+        })
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || String(d.success) !== 'true') throw new Error(d.message || 'failed');
+      form.reset(); stat.className = 'mstat ok'; stat.textContent = 'Thank you. Your message has been sent.';
+    } catch (err) {
+      stat.className = 'mstat err';
+      stat.innerHTML = 'Sorry, the message could not be sent. Please email <a href="mailto:imran.kabir.usa@gmail.com">imran.kabir.usa@gmail.com</a> directly.';
+    } finally { send.disabled = false; }
+  });
+})();
 </script>
 </body>
 </html>
