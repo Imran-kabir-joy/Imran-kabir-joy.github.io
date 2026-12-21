@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "source": "https://scholar.google.com/citations?user=XY_yRYkAAAAJ",
  "citations": 139,
  "h_index": 6,
@@ -16,8 +16,8 @@
    "cites": 35
   },
   {
-   "title": "Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease",
-   "year": 2024,
+   "title": "Performance Benchmarking of Transformer-based Pretrained Deep Learning Models for Keratoconus Disease Identification",
+   "year": 2026,
    "cites": 33
   },
   {
@@ -52,11 +52,6 @@
   },
   {
    "title": "Deep Learning-Driven Skin Cancer Diagnosis: Advanced Neural Network Architectures for Automated Detection and Classification in Dermatology",
-   "year": 2026,
-   "cites": 0
-  },
-  {
-   "title": "Performance Benchmarking of Transformer-based Pretrained Deep Learning Models for Keratoconus Disease Identification",
    "year": 2026,
    "cites": 0
   },
